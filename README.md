@@ -26,7 +26,6 @@ Atualmente estou estudando por conta própria, fazendo cursos online e criando p
 Este repositório faz parte do meu processo de aprendizado. Aqui você vai encontrar:
 
 - 🧠 Exercícios resolvidos
-- 🤖 Scripts de automação
 - 💡 Mini-projetos com dados
 - 🌍 Testes com Flask e Django (em breve!)
 
